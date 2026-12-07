@@ -139,7 +139,7 @@ function renderShell() {
           <div class="topbar-title">KOLOS · BOTAS<strong>${escapeHtml(viewTitle())}</strong></div>
           <div class="top-actions">
             ${state.user.role === 'ventas' ? '' : `<button class="icon-btn" title="Notificaciones" aria-label="Notificaciones" data-action="nav" data-view="notifications">♧${unread ? '<span class="notification-dot"></span>' : ''}</button><button class="icon-btn" title="Actualizar" aria-label="Actualizar" data-action="refresh">↻</button>`}
-            <button class="profile-top-btn" data-action="edit-profile">Editar perfil</button><button class="icon-btn" title="Cerrar sesión" aria-label="Cerrar sesión" data-action="logout">↗</button>
+            <button class="profile-top-btn" data-action="edit-profile">Editar perfil</button> <button class="profile-top-btn" data-action="logout">Cerrar sesión</button>
           </div>
         </header>
         <section class="content" id="viewContent">${renderCurrentView()}</section>
