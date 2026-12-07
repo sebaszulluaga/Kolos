@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+    <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#f1e6df"/><stop offset="1" stop-color="#fffaf7"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="8"/></filter></defs>
+    <rect width="480" height="300" rx="26" fill="url(#g)"/><path d="M75 135 Q230 105 395 145 L420 205 Q250 245 90 198Z" fill="#f7f3ee" stroke="#b7a59a" stroke-width="8"/><path d="M85 182 Q250 226 412 184 L416 210 Q250 258 92 210Z" fill="#d2c3b8"/>
+    <text x="24" y="250" font-family="Arial" font-size="25" font-weight="bold" fill="#50343b">Plataforma</text>
+    <text x="24" y="278" font-family="Arial" font-size="16" fill="#8c6b70">Altura y estilo</text></svg>

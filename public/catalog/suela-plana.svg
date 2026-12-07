@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+    <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#eee5dd"/><stop offset="1" stop-color="#fffaf7"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="8"/></filter></defs>
+    <rect width="480" height="300" rx="26" fill="url(#g)"/><ellipse cx="250" cy="178" rx="160" ry="36" fill="#c9b9aa"/><path d="M95 155 Q170 120 330 142 Q385 150 410 175 Q380 212 150 208 Q92 200 95 155" fill="#fdfbf8" stroke="#b9a99b" stroke-width="8"/><path d="M110 180 Q240 210 392 180" fill="none" stroke="#9f8877" stroke-width="8"/>
+    <text x="24" y="250" font-family="Arial" font-size="25" font-weight="bold" fill="#50343b">Suela clásica</text>
+    <text x="24" y="278" font-family="Arial" font-size="16" fill="#8c6b70">Base cómoda</text></svg>

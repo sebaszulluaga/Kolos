@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+    <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#d4b5ac"/><stop offset="1" stop-color="#fffaf7"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="8"/></filter></defs>
+    <rect width="480" height="300" rx="26" fill="url(#g)"/><rect x="40" y="40" width="400" height="165" rx="20" fill="#bd9993"/><path d="M60 170 Q140 45 240 60 L410 45" stroke="#fff" stroke-width="18" opacity=".42" fill="none"/>
+    <text x="24" y="250" font-family="Arial" font-size="25" font-weight="bold" fill="#50343b">Charol</text>
+    <text x="24" y="278" font-family="Arial" font-size="16" fill="#8c6b70">Brillo elegante</text></svg>

@@ -1,0 +1,14 @@
+{
+  "name": "kolos-produccion",
+  "version": "1.1.0",
+  "private": true,
+  "description": "PWA para pedidos personalizados y control de producción de calzado en cuero.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node tests/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#27382d">
+  <meta name="description" content="Kolos Producción: pedidos personalizados y control de producción de calzado artesanal en cuero.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/favicon.ico?v=kolos3" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/styles.css?v=kolos3">
+  <title>Kolos Producción</title>
+</head>
+<body>
+  <div id="app" class="app-root">
+    <main class="login-shell">
+      <section class="login-card">
+        <div class="brand-lockup">
+          <img class="brand-logo" src="/logo-kolos.svg" alt="Kolos">
+          <div>
+            <div class="brand-name">KOLOS</div>
+            <div class="brand-subtitle">BOTAS · PRODUCCIÓN</div>
+          </div>
+        </div>
+        <div class="login-copy">
+          <p class="eyebrow">GESTIÓN DE PRODUCCIÓN</p>
+          <h1>El arte de crear<br><em>cada paso.</em></h1>
+          <p class="muted">Ingresa para gestionar pedidos, materiales y etapas de fabricación.</p>
+        </div>
+        <form id="loginForm" class="form-stack">
+          <label>Usuario<input name="username" autocomplete="username" placeholder="Tu usuario" required></label>
+          <label>Contraseña<input name="password" type="password" autocomplete="current-password" placeholder="Tu contraseña" required></label>
+          <button class="btn btn-primary btn-full" type="submit">Ingresar <span aria-hidden="true">→</span></button>
+          <p id="loginError" class="form-error" role="alert"></p>
+        </form>
+        <p class="login-footnote">Botas de cuero · Hechas para tus rutas y aventuras</p>
+      </section>
+      <aside class="login-art" aria-hidden="true">
+        <div class="art-circle"></div>
+        <div class="art-label">HECHO A MANO<br><span>EN CUERO</span></div>
+        <div class="art-line"></div>
+        <div class="art-number">01 / 05</div>
+      </aside>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="printArea" class="print-area"></div>
+  <script src="/app.js?v=kolos3" defer></script>
+</body>
+</html>
