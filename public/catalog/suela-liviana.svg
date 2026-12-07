@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+    <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#e8ecee"/><stop offset="1" stop-color="#fffaf7"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="8"/></filter></defs>
+    <rect width="480" height="300" rx="26" fill="url(#g)"/><path d="M80 150 Q210 112 390 148 L415 185 Q250 220 95 196Z" fill="#fff" stroke="#c3cdd0" stroke-width="8"/><path d="M115 178 Q250 204 380 177" fill="none" stroke="#d5dfe1" stroke-width="10"/>
+    <text x="24" y="250" font-family="Arial" font-size="25" font-weight="bold" fill="#50343b">Suela liviana</text>
+    <text x="24" y="278" font-family="Arial" font-size="16" fill="#8c6b70">Flexibilidad</text></svg>
